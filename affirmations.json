@@ -1,6 +1,7 @@
+
 {
-  "version": 1,
-  "updatedAt": "2026-11-27",
+  "version": 2,
+  "updatedAt": "2026-11-28",
   "affirmations": [
     {
       "id": 1,
@@ -68,6 +69,206 @@
       "text": {
         "en": "With every breath, my mind becomes clearer, sharper, and more centered.",
         "hi": "हर सांस के साथ मेरा मन अधिक स्पष्ट, केंद्रित और एकाग्र होता जाता है।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 8,
+      "category": "Self-Belief",
+      "text": {
+        "en": "I trust my abilities and believe in my power to create positive change.",
+        "hi": "मुझे अपनी क्षमताओं पर विश्वास है और मैं सकारात्मक बदलाव लाने की अपनी शक्ति पर भरोसा रखता हूँ।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 9,
+      "category": "Emotional Balance",
+      "text": {
+        "en": "I can observe my emotions without allowing them to control my actions.",
+        "hi": "मैं अपनी भावनाओं को समझ सकता हूँ और उन्हें अपने कार्यों पर हावी नहीं होने देता।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 10,
+      "category": "Courage",
+      "text": {
+        "en": "I choose courage over fear and take one meaningful step forward.",
+        "hi": "मैं डर के बजाय साहस चुनता हूँ और आगे बढ़ने के लिए एक सार्थक कदम उठाता हूँ।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 11,
+      "category": "Self-Worth",
+      "text": {
+        "en": "My worth is not defined by other people's opinions or expectations.",
+        "hi": "मेरा मूल्य दूसरों की राय या अपेक्षाओं से निर्धारित नहीं होता।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 12,
+      "category": "Resilience",
+      "text": {
+        "en": "Every challenge gives me an opportunity to learn, adapt, and grow stronger.",
+        "hi": "हर चुनौती मुझे सीखने, खुद को ढालने और अधिक मजबूत बनने का अवसर देती है।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 13,
+      "category": "Letting Go",
+      "text": {
+        "en": "I release what I cannot control and focus on what I can change.",
+        "hi": "मैं उन बातों को छोड़ देता हूँ जिन्हें नियंत्रित नहीं कर सकता और उन पर ध्यान देता हूँ जिन्हें बदल सकता हूँ।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 14,
+      "category": "Discipline",
+      "text": {
+        "en": "Small consistent actions bring me closer to the life I want to create.",
+        "hi": "छोटे-छोटे निरंतर प्रयास मुझे अपने मनचाहे जीवन के करीब ले जाते हैं।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 15,
+      "category": "Inner Strength",
+      "text": {
+        "en": "I have the strength to face difficult moments with patience and wisdom.",
+        "hi": "मेरे भीतर कठिन परिस्थितियों का धैर्य और समझदारी से सामना करने की शक्ति है।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 16,
+      "category": "Healthy Relationships",
+      "text": {
+        "en": "I build relationships through kindness, honesty, respect, and understanding.",
+        "hi": "मैं दयालुता, ईमानदारी, सम्मान और समझदारी से रिश्ते बनाता हूँ।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 17,
+      "category": "Mindfulness",
+      "text": {
+        "en": "I give my full attention to the present moment and welcome each experience with awareness.",
+        "hi": "मैं वर्तमान क्षण पर पूरा ध्यान देता हूँ और हर अनुभव का जागरूकता के साथ स्वागत करता हूँ।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 18,
+      "category": "Personal Growth",
+      "text": {
+        "en": "I allow myself to learn, improve, and become a better version of myself every day.",
+        "hi": "मैं हर दिन सीखने, बेहतर बनने और स्वयं का एक बेहतर रूप विकसित करने के लिए तैयार हूँ।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 19,
+      "category": "Patience",
+      "text": {
+        "en": "I trust the process and give myself permission to grow at my own pace.",
+        "hi": "मैं जीवन की प्रक्रिया पर भरोसा रखता हूँ और अपनी गति से आगे बढ़ने की अनुमति स्वयं को देता हूँ।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 20,
+      "category": "Positive Mindset",
+      "text": {
+        "en": "I focus on possibilities instead of limitations and solutions instead of problems.",
+        "hi": "मैं सीमाओं के बजाय संभावनाओं और समस्याओं के बजाय समाधानों पर ध्यान देता हूँ।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 21,
+      "category": "Self-Compassion",
+      "text": {
+        "en": "I treat myself with kindness and allow myself to make mistakes and learn.",
+        "hi": "मैं अपने साथ दयालुता से पेश आता हूँ और गलतियों से सीखने की अनुमति स्वयं को देता हूँ।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 22,
+      "category": "Motivation",
+      "text": {
+        "en": "My purpose gives direction to my actions and meaning to my efforts.",
+        "hi": "मेरा उद्देश्य मेरे कार्यों को दिशा और मेरे प्रयासों को अर्थ देता है।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 23,
+      "category": "Calmness",
+      "text": {
+        "en": "I create space between my thoughts and reactions, choosing calm and clarity.",
+        "hi": "मैं अपने विचारों और प्रतिक्रियाओं के बीच ठहराव लाता हूँ और शांति तथा स्पष्टता चुनता हूँ।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 24,
+      "category": "Healthy Boundaries",
+      "text": {
+        "en": "I respect my needs and confidently maintain healthy personal boundaries.",
+        "hi": "मैं अपनी आवश्यकताओं का सम्मान करता हूँ और आत्मविश्वास के साथ स्वस्थ व्यक्तिगत सीमाएँ बनाए रखता हूँ।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 25,
+      "category": "Success Mindset",
+      "text": {
+        "en": "I define success through meaningful progress, learning, and the positive impact I create.",
+        "hi": "मैं सफलता को सार्थक प्रगति, सीखने और अपने सकारात्मक योगदान से परिभाषित करता हूँ।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 26,
+      "category": "Self-Respect",
+      "text": {
+        "en": "I honor my values, respect my choices, and stand by what truly matters to me.",
+        "hi": "मैं अपने मूल्यों का सम्मान करता हूँ, अपने निर्णयों को महत्व देता हूँ और उन बातों पर कायम रहता हूँ जो मेरे लिए वास्तव में महत्वपूर्ण हैं।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 27,
+      "category": "Hope",
+      "text": {
+        "en": "Every new day brings fresh opportunities, and I welcome them with an open mind.",
+        "hi": "हर नया दिन नए अवसर लेकर आता है और मैं खुले मन से उनका स्वागत करता हूँ।"
       },
       "author": "NLP Mindfulness",
       "isActive": true
