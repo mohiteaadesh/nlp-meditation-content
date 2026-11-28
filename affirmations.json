@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-27",
+  "affirmations": [
+    {
+      "id": 1,
+      "category": "Peace",
+      "text": {
+        "en": "Peace begins with a conscious breath and a calm, quiet mind.",
+        "hi": "शांति की शुरुआत एक सचेत सांस और शांत, स्थिर मन से होती है।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 2,
+      "category": "Confidence",
+      "text": {
+        "en": "I possess all the inner resources needed to overcome any life challenge.",
+        "hi": "जीवन की किसी भी चुनौती को पार करने के लिए सभी आंतरिक संसाधन मेरे भीतर मौजूद हैं।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 3,
+      "category": "Positivity",
+      "text": {
+        "en": "I choose to see opportunities and goodness in every moment.",
+        "hi": "मैं हर पल में अवसर और अच्छाई देखना चुनता हूँ।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 4,
+      "category": "Healing",
+      "text": {
+        "en": "My body and mind heal naturally as I relax and let go of stress.",
+        "hi": "जैसे ही मैं तनाव छोड़कर विश्राम करता हूँ, मेरा शरीर और मन स्वाभाविक रूप से स्वस्थ होते हैं।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 5,
+      "category": "Gratitude",
+      "text": {
+        "en": "I am deeply grateful for this present moment and all the blessings in my life.",
+        "hi": "मैं इस वर्तमान क्षण और अपने जीवन के सभी आशीर्वादों के लिए गहराई से आभारी हूँ।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 6,
+      "category": "Self-Love",
+      "text": {
+        "en": "I accept myself unconditionally and honor my personal growth journey.",
+        "hi": "मैं स्वयं को बिना शर्त स्वीकार करता हूँ और अपनी प्रगति की यात्रा का सम्मान करता हूँ।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    },
+    {
+      "id": 7,
+      "category": "Focus",
+      "text": {
+        "en": "With every breath, my mind becomes clearer, sharper, and more centered.",
+        "hi": "हर सांस के साथ मेरा मन अधिक स्पष्ट, केंद्रित और एकाग्र होता जाता है।"
+      },
+      "author": "NLP Mindfulness",
+      "isActive": true
+    }
+  ]
+}
