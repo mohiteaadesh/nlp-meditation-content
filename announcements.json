@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-19T19:00:00Z",
+  "announcements": [
+    {
+      "id": "feature_2026_12_announcements_01",
+      "type": "NEW_FEATURE",
+      "title": {
+        "en": "Introducing In-App Announcements",
+        "hi": "इन-ऐप घोषणाओं की नई सुविधा"
+      },
+      "message": {
+        "en": "Stay informed about new guided sessions, feature improvements, and app updates right inside the app—without push notifications or interruptions.",
+        "hi": "अब बिना किसी पुश नोटिफिकेशन या बाधा के ऐप के भीतर ही नए निर्देशित सत्रों, नई सुविधाओं और ऐप अपडेट की जानकारी प्राप्त करें।"
+      },
+      "publishedAt": "2026-12-19T12:00:00Z",
+      "minAppVersionCode": 1,
+      "maxAppVersionCode": null,
+      "targetAction": "OPEN_ABOUT_APP",
+      "priority": "NORMAL",
+      "isActive": true
+    },
+    {
+      "id": "audio_2026_12_guided_meditation_01",
+      "type": "NEW_AUDIO",
+      "title": {
+        "en": "New Guided Meditation Audio Available",
+        "hi": "नया निर्देशित ध्यान ऑडियो उपलब्ध है"
+      },
+      "message": {
+        "en": "Explore our latest guided meditation session designed to help you relax deeply and restore calm. Open Meditation to listen when you are ready.",
+        "hi": "गहन विश्राम और मानसिक शांति पाने के लिए हमारा नवीनतम निर्देशित ध्यान सत्र सुनें। तैयार होने पर सुनने के लिए ध्यान अनुभाग खोलें।"
+      },
+      "publishedAt": "2026-12-19T12:30:00Z",
+      "minAppVersionCode": 1,
+      "maxAppVersionCode": 100,
+      "targetAction": "OPEN_MEDITATION",
+      "priority": "HIGH",
+      "isActive": true
+    }
+  ]
+}
